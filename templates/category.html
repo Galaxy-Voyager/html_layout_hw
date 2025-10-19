@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Категория 1 - Магазин товаров</title>
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar {
+            background-color: #f8f9fa;
+            min-height: 100vh;
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-content {
+            padding-top: 40px;
+            padding-right: 40px;
+            padding-left: 100px;
+        }
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .product-card {
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .user-menu {
+            margin-top: auto;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-3 col-lg-2 sidebar">
+                <div>
+                    <h4 class="text-center mb-4">Меню</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/catalog">Категории</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/category"><strong>Категория 1</strong></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/orders">Заказы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contacts">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="user-menu">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-primary btn-sm w-100 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Пользователь
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Профиль</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Выход</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <main class="col-md-9 col-lg-15 px-10 main-content">
+                <div class="page-title">
+                    <h1 class="h2">Категория 1</h1>
+                </div>
+
+                <div class="row cols-md-4 g-5">
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 1</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 2</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 3</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 4</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 5</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 offset-md-1">
+                        <div class="card product-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Товар 6</h5>
+                                <h3 class="text-primary">$ 100</h3>
+                                <p class="card-text">10 users includes 2 GB of storage, Email support. Help center access</p>
+                                <button class="btn btn-primary">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="../static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
