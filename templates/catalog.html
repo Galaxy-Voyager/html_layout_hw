@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Магазин товаров</title>
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar {
+            background-color: #f8f9fa;
+            min-height: 100vh;
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-content {
+            padding-top: 40px;
+            padding-right: 40px;
+            padding-left: 100px;
+        }
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .catalog-container {
+            margin-bottom: 30px;
+            margin-left: 80px;
+            margin-right: 80px;
+        }
+        .catalog-row {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -15px;
+            margin-left: -15px;
+        }
+        .catalog-col {
+            flex: 0 0 50%;
+            max-width: 50%;
+            padding-right: 15px;
+            padding-left: 15px;
+        }
+        .card-top {
+            background-color: #55595d;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 200px;
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-text {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        .user-menu {
+            margin-top: auto;
+            padding: 20px;
+        }
+        .btn-group-sm > .btn {
+            padding: 0.25rem 0.5rem;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-3 col-lg-2 sidebar">
+                <div>
+                    <h4 class="text-center mb-4">Меню</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/catalog"><strong>Категории</strong></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/orders">Заказы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contacts">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="user-menu">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-primary btn-sm w-100 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Пользователь
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Профиль</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Выход</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <main class="col-md-9 col-lg-15 px-10 main-content">
+                <div class="page-title">
+                    <h1 class="h2">Каталог</h1>
+                </div>
+
+                <div class="catalog-row">
+                    <div class="catalog-col">
+                        <div class="card catalog-container">
+                            <div class="card-top">
+                                <h5>Thumbnail</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This is little bit longer.</p>
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="catalog-col">
+                        <div class="card catalog-container">
+                            <div class="card-top">
+                                <h5>Thumbnail</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This is little bit longer.</p>
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="catalog-col">
+                        <div class="card catalog-container">
+                            <div class="card-top">
+                                <h5>Thumbnail</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This is little bit longer.</p>
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="catalog-col">
+                        <div class="card catalog-container">
+                            <div class="card-top">
+                                <h5>Thumbnail</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This is little bit longer.</p>
+                                <div class="btn-group btn-group-sm">
+                                    <button type="button" class="btn btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="../static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
